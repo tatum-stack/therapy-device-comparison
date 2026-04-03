@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Treatment Device Matcher - 低周波・高周波治療器 比較・おすすめツール</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="header-bg"></div>
+        <div class="header-content">
+            <h1>Therapy Device Matcher</h1>
+            <p>ケーズデンキ取扱全メーカー（オムロン・パナソニック・アテックス・マクセル）<br>あなたに最適な治療器を見つけます。</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Use Case Matcher -->
+        <section id="matcher" class="glass-card section-container">
+            <h2>最適な1台を見つける（マッチング診断）</h2>
+            <div id="quiz-container">
+                <p id="question-text">あなたが治療器を使う主なタイミングや目的は何ですか？</p>
+                <div class="options-grid" id="options-container">
+                    <button class="quiz-btn" data-profile="work">仕事中や家事をしながら、気付かずケアしたい</button>
+                    <button class="quiz-btn" data-profile="budget">手軽に疲れた部位をしっかりマッサージしたい</button>
+                    <button class="quiz-btn" data-profile="sports">スポーツ後の酷使した筋肉疲労・関節ケアをしたい</button>
+                    <button class="quiz-btn" data-profile="cordless">コードレスで筋肉に直接刺激（EMS運動）を与えたい</button>
+                    <button class="quiz-btn" data-profile="fitness">足裏やふくらはぎを乗せて手軽にリフレッシュしたい</button>
+                </div>
+            </div>
+            
+            <div id="result-container" class="hidden result-box">
+                <h3>あなたへのおすすめはズバリこれ！</h3>
+                <div id="recommended-product"></div>
+                <button id="reset-quiz" class="outline-btn mt-4">診断をやり直す</button>
+            </div>
+        </section>
+
+        <!-- Comparison Matrix -->
+        <section id="comparison" class="glass-card section-container">
+            <h2>全機種 定量データ比較</h2>
+            <div class="table-scroll">
+                <table id="compare-table">
+                    <thead>
+                        <tr>
+                            <th>機種</th>
+                            <th>メーカー</th>
+                            <th>種類</th>
+                            <th>目安価格</th>
+                            <th>周波数・モード</th>
+                            <th>重量・電源</th>
+                        </tr>
+                    </thead>
+                    <tbody id="compare-body">
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Deep Dive & Tradeoffs -->
+        <section id="deep-dive" class="section-container">
+            <h2>独自技術とトレードオフ解説</h2>
+            <div class="grid-cards" id="cards-container">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by Antigravity - Data sourced from Official Manufacturer Sites & Ks Denki Lineup</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
